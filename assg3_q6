@@ -1,0 +1,11 @@
+def main():
+    value = input("Enter a value:")
+
+    print("Value is:", value)
+    print("Data type is:", type(value))
+    print("Memory address is:", id(value))
+    print("Size in bytes is:", value.__sizeof__())
+
+
+if __name__ == "__main__":
+    main()
